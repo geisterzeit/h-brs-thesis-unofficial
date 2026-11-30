@@ -8,7 +8,7 @@
   below: below,
   text(size: size, weight: "bold")[
     #if it.numbering != none {
-      numbering("1.1", ..counter(heading).at(it.location()))
+      numbering(it.numbering, ..counter(heading).at(it.location()))
       h(0.5em)
     }
     #it.body
@@ -39,7 +39,7 @@
   show figure.caption: set text(size: 10pt)
   show figure.where(kind: table): set figure(kind: image)
 
-  show bibliography: set heading(numbering: "1.")
+  show bibliography: set heading(numbering: "1.1")
   set bibliography(title: bib-title, style: "../din-1505-2.csl")
 
   body
